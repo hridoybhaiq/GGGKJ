@@ -114,3 +114,4 @@ jobs:
           name: GI-EARN-admin-debug-apk
           path: admin-app/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+ 
